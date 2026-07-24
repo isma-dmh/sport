@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Modifiaction de joueur
+{% endblock %}
+
+{% block body %}
+	<main>
+		<div class="bloc-joueur">
+			<p class="name">{{joueur.lastname ~" "~ joueur.firstname}} joue maintenant a {{joueur.equipe}}</p>
+		</div>
+	</main>
+{% endblock %}

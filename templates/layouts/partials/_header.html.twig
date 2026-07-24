@@ -1,0 +1,18 @@
+<header>
+	<a href={{path("app_home")}}>
+		<h1>BASKET-WORLD</h1>
+	</a>
+	<nav>
+		<a href={{path("app_joueurs_index")}}>Liste des joueurs</a>
+		{% if app.user %}
+			{% if app.user.isVerified %}
+				<a href={{path("app_joueurs_create")}}>Creer joueurs</a>
+			{% endif %}
+			<a href={{path("app_account")}}>Profil</a>
+			<a href={{path("app_logout")}}>Se deconnecter</a>
+		{% else %}
+			<a href={{path("app_register")}}>S'inscrire</a>
+			<a href={{path("app_login")}}>Se connecter</a>
+		{% endif %}
+	</nav>
+</header>

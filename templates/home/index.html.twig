@@ -1,0 +1,20 @@
+{% extends 'base.html.twig' %}
+
+{% block title "Projet-Sport"%}
+
+{% block body %}
+
+	<video controls autoplay muted >
+
+		<source src="{{asset('videos/basket.mp4')}}">
+
+	</video>
+
+	<div id="bloc-text">
+		<h2>Bienvenue sur BasketWorld</h2>
+		<p>
+			Le basketball, bien plus qu'un sport. C'est une passion qui unit des millions de personnes à travers le monde, des grandes salles illuminées aux terrains en plein air. Découvrez l'univers du ballon orange : ses joueurs légendaires, ses franchises emblématiques, ses dunks spectaculaires et ses moments historiques qui ont marqué l'histoire du sport. Que vous soyez fan de NBA, joueur amateur ou simple passionné, plongez dans le monde du basketball et explorez tout ce qui fait la grandeur de ce sport unique.Explorez. Découvrez. Vibrez.
+		</p>
+	</div>
+
+{% endblock %}

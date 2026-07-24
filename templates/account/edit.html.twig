@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Editer Utilisateur
+{% endblock %}
+
+{% block body %}
+	<main>
+
+		<div id="form-user">
+			<h1>Modifier l'utilisateur
+				{{user.firstname~" "~user.lastname}}
+			</h1>
+			{{form(usermonForm)}}
+			</div>
+		</main>
+	{% endblock %}

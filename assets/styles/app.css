@@ -1,0 +1,233 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    a {
+        color: blue;
+        text-decoration: underline;
+    }
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 1rem;
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.459);
+    margin-bottom: 3rem;
+    align-items: center;
+
+    nav {
+        display: flex;
+        gap: 1rem;
+    }
+
+    nav > a {
+        transition: 0.2s ease-in-out;
+    }
+
+    nav > a:hover {
+        color: red;
+        text-decoration: underline;
+    }
+}
+
+video {
+    width: 95dvw;
+    height: 70dvh;
+    display: block;
+    object-fit: cover;
+    margin: auto;
+    border-radius: 15px;
+    margin-bottom: 3rem;
+}
+
+#bloc-text {
+    padding: 1rem 4rem;
+    width: 95dvw;
+    margin: auto;
+    box-shadow: 0 0 20px 0 black;
+    border-radius: 10px;
+    margin-bottom: 3rem;
+
+    h2 {
+        text-align: center;
+        padding-bottom: 1rem;
+    }
+
+    p {
+        text-align: center;
+        line-height: 2rem;
+    }
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 3rem;
+    flex: 1;
+}
+
+main > .bloc-joueur {
+    display: flex;
+    text-align: center;
+    margin: 0 1rem;
+    margin-bottom: 1rem;
+    align-items: center;
+    background-color: whitesmoke;
+
+    .name {
+        flex: 2;
+    }
+
+    .firstname {
+        flex: 2;
+    }
+
+    .createur {
+        flex: 3;
+    }
+
+    .likes{
+        flex: 2;
+    }
+
+    .details {
+        flex: 1;
+    }
+
+    .link-detail {
+        font-size: 1.5rem;
+        transition: 0.2s ease-in-out;
+    }
+
+    .link-detail:hover {
+        transform: scaleY(1.5);
+    }
+}
+
+main > .bloc-joueur.legend {
+    background-color: black;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1rem 0;
+    margin-bottom: 2rem;
+}
+
+main > #button {
+    display: flex;
+    margin: 2rem auto;
+    gap: 1rem;
+    align-items: center;
+
+    .modify {
+        background-color: blue;
+        color: white;
+        font-weight: bolder;
+        padding: 1rem 2rem;
+        border-radius: 10px;
+    }
+
+    .delete {
+        background-color: red;
+        color: white;
+        font-weight: bolder;
+        padding: 1rem 2rem;
+        border-radius: 10px;
+    }
+
+    .back {
+        background-color: grey;
+        color: white;
+        font-weight: bolder;
+        padding: 1rem 2rem;
+        border-radius: 10px;
+    }
+}
+
+main > #form {
+    width: 90%;
+    margin: auto;
+}
+
+#bloc-joueur {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border: solid 1px black;
+    border-radius: 10px;
+    margin: 0 4rem;
+    padding: 1rem 0;
+
+    h2 {
+        font-size: 3rem;
+    }
+
+    img {
+        width: 200px;
+        height: 150px;
+    }
+
+    .default-avatar{
+        width: 150px;
+        height: 150px;
+    }
+
+    p {
+        font-size: 1.5rem;
+        align-self: start;
+        padding: 0 5rem;
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        span {
+            font-weight: bold;
+        }
+    }
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    color: white;
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.502);
+}
+
+#form-user{
+
+    text-align: center;
+
+}
+
+form > #joueur{
+    width: 100%;
+}

@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+
+{% block title 'Profile' %}
+
+{% block body %}
+	<main>
+		<div class="row">
+			<div class="col-md-6 mx-auto text-center">
+				<h1>Mon profile</h1>
+				<br>
+				<p>{{ app.user.email }}</p>
+				<h2>{{ app.user.firstname ~ " " ~ app.user.lastname }}</h2>
+				<p>Cree le
+					{{ app.user.createdAt|date("d/m/Y") }}</p>
+				<br>
+				<p>
+					<a class="btn btn-primary btn-sm" href={{path("app_account_edit")}}>Modifier</a>
+				</p>
+			</div>
+		</div>
+	</main>
+{% endblock %}
